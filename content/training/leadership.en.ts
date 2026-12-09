@@ -106,6 +106,10 @@ export const leadershipEn: TrainingTaskContent = {
         label: "Leadership knowledge base (PDF)",
         href: "/downloads/Kronberg_Wissensbasis_Fuehrung.pdf",
       },
+      {
+        label: "Leadership case worksheet (Word, German)",
+        href: "/downloads/Kronberg_Arbeitsblatt.docx",
+      },
     ],
   },
   reset: "Change area",

@@ -106,6 +106,10 @@ export const leadershipDe: TrainingTaskContent = {
         label: "Wissensbasis Führung (PDF)",
         href: "/downloads/Kronberg_Wissensbasis_Fuehrung.pdf",
       },
+      {
+        label: "Arbeitsblatt zu den Führungsfällen (Word)",
+        href: "/downloads/Kronberg_Arbeitsblatt.docx",
+      },
     ],
   },
   reset: "Bereich wechseln",
